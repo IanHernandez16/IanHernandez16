@@ -1,6 +1,10 @@
+![Ian Hernández: diseño, programo y publico páginas web para negocios](portada.png)
+
 # Hola, soy Ian Hernández
 
-Desarrollador web y estudiante de Ingeniería Electrónica en la Universidad del Cauca (Popayán, Colombia). Diseño, programo y publico páginas web para negocios.
+Desarrollador web y estudiante de Ingeniería Electrónica en la Universidad del Cauca (Popayán, Colombia).
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white) ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ## Páginas web
 
@@ -29,4 +33,4 @@ WordPress y Tutor LMS<br><br>
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/ian-alejandro-hern%C3%A1ndez-collazos-949097368)
+¿Necesitas una página web? Escríbeme por [LinkedIn](https://www.linkedin.com/in/ian-alejandro-hern%C3%A1ndez-collazos-949097368).
